@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="680,220" overflow="scroll" scrollBarFlags="2">
+  <displayList>
+    <text id="description" name="descriptionTxt" xy="0,0" size="660,220" font="Microsoft YaHei" fontSize="24" color="#f4f0e8" autoSize="none" text="从左侧选择 MOD 查看介绍。" touchable="false" />
+  </displayList>
+</component>

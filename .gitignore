@@ -1,0 +1,19 @@
+# Monorepo 顶层忽略规则（各模板详细规则见 Unity2DTemplate/.gitignore 与 Unity3DTemplate/.gitignore）
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# IDE 与编辑器本地配置
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userprefs
+*.DotSettings.user
+
+# 操作系统临时文件
+.DS_Store
+Thumbs.db
+Desktop.ini

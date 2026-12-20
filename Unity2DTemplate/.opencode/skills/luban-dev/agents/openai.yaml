@@ -1,0 +1,6 @@
+﻿interface:
+  display_name: "Luban 配表"
+  short_description: "Unity2DTemplate 的 Luban 加表、schema、填表、排错、校验与运行时接入"
+  default_prompt: "使用 $luban-dev，按项目约定维护 Assets/DataTables 与 Luban 生成代码。"
+policy:
+  allow_implicit_invocation: true

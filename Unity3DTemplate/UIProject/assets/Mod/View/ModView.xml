@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="1920,1080">
+  <displayList>
+    <graph id="modalShield" name="modalShield" xy="0,0" size="1920,1080" type="rect" lineSize="0" lineColor="#ff3b3c45" fillColor="#ef111217" touchable="true">
+      <relation target="" sidePair="width-width,height-height" />
+    </graph>
+    <component id="layout" name="layout" src="r00011" fileName="Com/ModLayout.xml" xy="0,0" />
+  </displayList>
+</component>

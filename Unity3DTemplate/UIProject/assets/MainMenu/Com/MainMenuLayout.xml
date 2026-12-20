@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="1920,1080">
+  <displayList>
+    <image id="scene" name="sceneBgPlaceholder" src="scene001" fileName="Images/ScenePlaceholder.png" xy="0,0" size="1920,1080" touchable="false" color="#505159" />
+    <graph id="menuBacking" name="menuBg" xy="0,0" size="640,1080" type="rect" lineSize="0" lineColor="#ff3b3c45" fillColor="#fa17181d" touchable="false" />
+    <text id="eyebrow" name="genreTxt" xy="100,130" size="450,40" font="Microsoft YaHei" fontSize="22" color="#e1aa67" autoSize="none" text="CO-OP  /  SURVIVAL" touchable="false" />
+    <text id="gameTitle" name="gameTitleTxt" xy="94,195" size="480,100" font="Microsoft YaHei" fontSize="48" color="#f4f0e8" autoSize="none" text="GAME CO-OP" touchable="false" />
+    <text id="subtitle" name="subtitleTxt" xy="100,295" size="440,50" font="Microsoft YaHei" fontSize="24" color="#b5b2ad" autoSize="none" text="向未知出发，与同伴生存。" touchable="false" />
+    <component id="continueButton" name="continueBtn" src="r00000" fileName="Com/MenuBtn.xml" xy="100,430" size="420,64" pkg="f70pfjtk">
+      <Button title="继续旅程" />
+    </component>
+    <component id="startButton" name="startBtn" src="r00000" fileName="Com/MenuBtn.xml" xy="100,510" size="420,64" pkg="f70pfjtk">
+      <Button title="新的旅程" />
+    </component>
+    <component id="settingsButton" name="settingsBtn" src="r00000" fileName="Com/MenuBtn.xml" xy="100,590" size="420,64" pkg="f70pfjtk">
+      <Button title="设置" />
+    </component>
+    <component id="modsButton" name="modsBtn" src="r00000" fileName="Com/MenuBtn.xml" xy="100,670" size="420,64" pkg="f70pfjtk">
+      <Button title="MOD" />
+    </component>
+    <component id="quitButton" name="quitBtn" src="r00000" fileName="Com/MenuBtn.xml" xy="100,750" size="420,64" pkg="f70pfjtk">
+      <Button title="退出游戏" />
+    </component>
+    <text id="status" name="statusTxt" xy="100,930" size="460,70" font="Microsoft YaHei" fontSize="20" color="#b5b2ad" autoSize="none" text="准备开始新的旅程" touchable="false" />
+    <text id="placeholderLabel" name="scenePlaceholderHintTxt" xy="1300,970" size="510,40" font="Microsoft YaHei" fontSize="22" color="#d0ced0" autoSize="none" text="场景背景 / 空白图片占位" touchable="false" />
+  </displayList>
+  <controller name="sessionState" pages="0,new,1,continue" />
+</component>

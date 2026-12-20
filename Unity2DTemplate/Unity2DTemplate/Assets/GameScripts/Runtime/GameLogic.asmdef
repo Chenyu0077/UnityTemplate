@@ -1,0 +1,27 @@
+{
+    "name": "GameLogic",
+    "rootNamespace": "GameScripts",
+    "references": [
+        "GUID:b822112b1095644469e11463d84a8f1d",
+        "GUID:e34a5702dd353724aa315fb8011f08c3",
+        "GUID:2a81c6962524d424a8ef5072bd3b0fa0",
+        "GUID:f4b3c9b258b9720429457195d5c71510",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:15fc0a57446b3144c949da3e2b9737a9",
+        "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+        "GUID:ed8cdd8bbf3a6a040a176c5f6cbae71a",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:e21465fd8e6bc144b81a2b5ac28de042",
+        "GUID:2bafac87e7f4b9b418d9448d219b01ab"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

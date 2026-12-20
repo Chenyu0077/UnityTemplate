@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="mnus2611" hasFavorites="true">
+  <resources>
+    <folder id="/Com/" name="Com" path="/" favorite="true"/>
+    <folder id="/Images/" name="Images" path="/" favorite="true"/>
+    <folder id="/View/" name="View" path="/" favorite="true"/>
+    <component id="r00006" name="MainMenuLayout.xml" path="/Com/" exported="true"/>
+    <component id="r00008" name="MainMenuView.xml" path="/View/" exported="true"/>
+    <image id="scene001" name="ScenePlaceholder.png" path="/Images/" exported="true"/>
+  </resources>
+  <publish name="MainMenu" genCode="true"/>
+</packageDescription>

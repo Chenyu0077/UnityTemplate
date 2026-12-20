@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="1920,1080">
+  <displayList>
+    <text id="count" name="modCountTxt" xy="290,267" size="520,45" font="Microsoft YaHei" fontSize="24" color="#e1aa67" autoSize="none" text="本地目录 · 0 个 MOD" touchable="false" />
+    <graph id="listBacking" name="listBg" xy="290,325" size="520,460" type="rect" lineSize="1" lineColor="#ff3b3c45" fillColor="#ff24252b" touchable="false" />
+    <list id="modList" name="modList" xy="305,340" size="490,430" overflow="scroll" scrollBarFlags="2" layout="single_column" lineGap="8" colGap="8" defaultItem="ui://modv2611r00002" />
+    <text id="empty" name="emptyStateTxt" xy="320,460" size="450,150" font="Microsoft YaHei" fontSize="24" color="#b5b2ad" autoSize="none" text="暂无本地 MOD&#10;可打开目录添加 MOD 后刷新" touchable="false" />
+    <graph id="detailBacking" name="detailBg" xy="845,325" size="785,460" type="rect" lineSize="1" lineColor="#ff3b3c45" fillColor="#ff24252b" touchable="false" />
+    <text id="detailTitle" name="modNameTxt" xy="885,355" size="700,60" font="Microsoft YaHei" fontSize="34" color="#f4f0e8" autoSize="none" text="选择一个 MOD" touchable="false" />
+    <text id="version" name="modVersionTxt" xy="885,430" size="700,40" font="Microsoft YaHei" fontSize="24" color="#e1aa67" autoSize="none" text="版本 —" touchable="false" />
+    <text id="author" name="modAuthorTxt" xy="885,480" size="700,40" font="Microsoft YaHei" fontSize="22" color="#b5b2ad" autoSize="none" text="作者 —" touchable="false" />
+    <component id="descriptionPanel" name="descriptionPanel" src="r00009" fileName="Com/ModDescriptionPanel.xml" xy="885,540" />
+    <text id="notice" name="noticeTxt" xy="290,790" size="1340,55" font="Microsoft YaHei" fontSize="20" color="#b5b2ad" autoSize="none" text="仅浏览本地 MOD 信息" touchable="false" />
+    <component id="refreshButton" name="refreshBtn" src="r00000" fileName="Com/MenuBtn.xml" xy="290,860" size="240,64" pkg="f70pfjtk">
+      <Button title="刷新" />
+    </component>
+    <component id="folderButton" name="openFolderBtn" src="r00000" fileName="Com/MenuBtn.xml" xy="550,860" size="280,64" pkg="f70pfjtk">
+      <Button title="打开目录" />
+    </component>
+  </displayList>
+</component>

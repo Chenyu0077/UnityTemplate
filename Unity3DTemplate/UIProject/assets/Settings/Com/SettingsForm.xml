@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="1920,1080">
+  <displayList>
+    <text id="category" name="sectionTitleTxt" xy="300,270" size="1000,45" font="Microsoft YaHei" fontSize="26" color="#e1aa67" autoSize="none" text="常规设置" touchable="false" />
+    <text id="label0" name="masterVolLabel" xy="320,360" size="500,45" font="Microsoft YaHei" fontSize="30" color="#f4f0e8" autoSize="none" text="主音量" touchable="false" />
+    <text id="tip0" name="masterVolHintTxt" xy="320,408" size="500,40" font="Microsoft YaHei" fontSize="21" color="#b5b2ad" autoSize="none" text="调整游戏整体音量" touchable="false" />
+    <graph id="line0" name="masterVolDivider" xy="320,470" size="1280,1" type="rect" lineSize="0" lineColor="#ff3b3c45" fillColor="#ff383940" touchable="false" />
+    <text id="label1" name="displayModeLabel" xy="320,500" size="500,45" font="Microsoft YaHei" fontSize="30" color="#f4f0e8" autoSize="none" text="显示模式" touchable="false" />
+    <text id="tip1" name="displayModeHintTxt" xy="320,548" size="500,40" font="Microsoft YaHei" fontSize="21" color="#b5b2ad" autoSize="none" text="在全屏与窗口间切换" touchable="false" />
+    <graph id="line1" name="displayModeDivider" xy="320,610" size="1280,1" type="rect" lineSize="0" lineColor="#ff3b3c45" fillColor="#ff383940" touchable="false" />
+    <text id="label2" name="frameRateLabel" xy="320,640" size="500,45" font="Microsoft YaHei" fontSize="30" color="#f4f0e8" autoSize="none" text="帧率上限" touchable="false" />
+    <text id="tip2" name="frameRateHintTxt" xy="320,688" size="500,40" font="Microsoft YaHei" fontSize="21" color="#b5b2ad" autoSize="none" text="限制渲染帧率" touchable="false" />
+    <graph id="line2" name="frameRateDivider" xy="320,750" size="1280,1" type="rect" lineSize="0" lineColor="#ff3b3c45" fillColor="#ff383940" touchable="false" />
+    <component id="volume" name="masterVolSlider" src="r00003" fileName="Com/VolSlider.xml" xy="1000,370" pkg="f70pfjtk" />
+    <text id="volumeValue" name="masterVolValueTxt" xy="1510,370" size="100,40" font="Microsoft YaHei" fontSize="24" color="#f4f0e8" autoSize="none" text="100%" touchable="false" />
+    <component id="displayMode" name="displayModeDropdown" src="r00005" fileName="Com/DropdownSelector.xml" xy="1000,500" pkg="f70pfjtk">
+      <ComboBox visibleItemCount="4">
+        <item title="全屏" />
+        <item title="窗口" />
+      </ComboBox>
+    </component>
+    <component id="frameRate" name="frameRateDropdown" src="r00005" fileName="Com/DropdownSelector.xml" xy="1000,640" pkg="f70pfjtk">
+      <ComboBox visibleItemCount="4">
+        <item title="30 FPS" />
+        <item title="60 FPS" />
+        <item title="120 FPS" />
+        <item title="不限帧率" />
+      </ComboBox>
+    </component>
+    <text id="saveHint" name="saveHintTxt" xy="320,805" size="1000,40" font="Microsoft YaHei" fontSize="22" color="#b5b2ad" autoSize="none" text="修改后立即生效并自动保存" touchable="false" />
+  </displayList>
+</component>

@@ -1,0 +1,52 @@
+using System;
+using FairyGUI;
+using ZEngine.Manager.UI;
+
+namespace GameScripts.UI
+{
+@@CONTROLLER_SUMMARY@@
+    public sealed class @@NAME@@Controller : BaseController
+    {
+        private @@NAME@@View _panel;
+        private @@NAME@@Model _data;
+
+@@CONTROLLER_INIT_SUMMARY@@
+        public override void Initialize()
+        {
+            base.Initialize();
+            _panel = _view as @@NAME@@View ?? throw new InvalidOperationException("View 类型不匹配。");
+@@BIND@@            _view.OnChanged += DataChanged;
+            DataChanged(_view.Data);
+        }
+
+        /// <summary>Data 引用变化时切换 Model 订阅；字段变化由 Model.Changed 通知。</summary>
+        private void DataChanged(BaseModel model)
+        {
+            if (_data != null) _data.Changed -= Refresh;
+            _model = model;
+            _data = model as @@NAME@@Model
+                ?? throw new InvalidOperationException("Model 类型不匹配。");
+            _data.Changed += Refresh;
+            Refresh();
+        }
+
+        /// <summary>把最新 Model 交给 View 渲染；不在 View 内绑定交互事件。</summary>
+        private void Refresh()
+        {
+            if (_panel != null && _data != null) _panel.Refresh(_data);
+        }
+@@CLOSE_METHOD@@
+@@CONTROLLER_RELEASE_SUMMARY@@
+        public override void OnRelease()
+        {
+            if (_panel != null)
+            {
+@@UNBIND@@                _panel.OnChanged -= DataChanged;
+            }
+            if (_data != null) _data.Changed -= Refresh;
+            _panel = null;
+            _data = null;
+            base.OnRelease();
+        }
+    }
+}

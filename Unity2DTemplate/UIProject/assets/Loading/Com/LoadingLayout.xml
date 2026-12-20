@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="1920,1080">
+  <displayList>
+    <graph id="backdrop" name="backdrop" xy="0,0" size="1920,1080" type="rect" lineSize="0" lineColor="#ff10141c" fillColor="#ff10141c">
+      <relation target="" sidePair="width-width,height-height" />
+    </graph>
+    <text id="title" name="titleTxt" xy="0,424" size="1920,52" font="Microsoft YaHei" fontSize="34" color="#fff4f0e8" autoSize="none" align="center" vAlign="middle" text="正在加载" touchable="false" />
+    <graph id="track" name="progressTrack" xy="600,548" size="720,12" type="rect" lineSize="0" lineColor="#ff2d2e36" fillColor="#ff2d2e36" touchable="false" />
+    <graph id="fill" name="progressFill" xy="600,548" size="720,12" type="rect" lineSize="0" lineColor="#ffe1aa67" fillColor="#ffe1aa67" touchable="false" />
+    <text id="percent" name="percentTxt" xy="600,576" size="720,32" font="Microsoft YaHei" fontSize="24" color="#ffe1aa67" autoSize="none" align="right" vAlign="middle" text="0%" touchable="false" />
+    <text id="tip" name="tipTxt" xy="600,624" size="720,32" font="Microsoft YaHei" fontSize="22" color="#ffa9a49b" autoSize="none" align="center" vAlign="middle" text="正在准备……" touchable="false" />
+  </displayList>
+</component>

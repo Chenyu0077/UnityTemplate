@@ -1,0 +1,26 @@
+{
+  "name": "GameScripts.Framework.PlayMode.Tests",
+  "rootNamespace": "GameScripts.Tests.Framework",
+  "references": [
+    "GameLogic",
+    "Zengine",
+    "FairyGUI",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.InputSystem",
+    "Unity.InputSystem.TestFramework"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

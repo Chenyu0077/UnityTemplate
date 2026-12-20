@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "luban": {
+      "command": "dotnet",
+      "args": [
+        "Unity2DTemplate/Tools/Luban.Mcp/Luban.Mcp.dll"
+      ],
+      "env": {
+        "LUBAN_DLL": "Unity2DTemplate/Tools/Luban/Luban.dll",
+        "LUBAN_AGENT_DLL": "Unity2DTemplate/Tools/Luban.Agent/Luban.Agent.dll"
+      },
+      "cwd": "."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+    "name": "GameLogic.Core.Tests",
+    "rootNamespace": "GameScripts.Tests.Core",
+    "references": [
+        "GameLogic",
+        "Zengine"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "autoReferenced": false
+}

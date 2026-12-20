@@ -1,0 +1,35 @@
+﻿{
+  "path": "../Unity2DTemplate/Assets/GameAssets/UI/FGUI",
+  "branchPath": "",
+  "fileExtension": "bytes",
+  "packageCount": 1,
+  "compressDesc": true,
+  "binaryFormat": true,
+  "jpegQuality": 80,
+  "compressPNG": false,
+  "codeGeneration": {
+    "allowGenCode": true,
+    "codePath": "../Unity2DTemplate/Assets/GameScripts/Runtime/AutoGenerate/FGUI",
+    "classNamePrefix": "UI",
+    "memberNamePrefix": "m_",
+    "packageName": "GameScripts.Generate.FGUI",
+    "ignoreNoname": true,
+    "getMemberByName": false,
+    "codeType": ""
+  },
+  "includeHighResolution": 1,
+  "branchProcessing": 0,
+  "seperatedAtlasForBranch": false,
+  "atlasSetting": {
+    "maxSize": 2048,
+    "paging": true,
+    "sizeOption": "pot",
+    "forceSquare": false,
+    "allowRotation": false,
+    "trimImage": true
+  },
+  "include2x": true,
+  "include3x": false,
+  "include4x": false,
+  "fileName": "Publish"
+}

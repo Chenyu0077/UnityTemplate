@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="1920,1080">
+  <displayList>
+    <graph id="modalShield" name="modalShield" xy="0,0" size="1920,1080" type="rect" lineSize="0" lineColor="#ff3b3c45" fillColor="#c20d0e12" touchable="true">
+      <relation target="" sidePair="width-width,height-height" />
+    </graph>
+    <graph id="dialog" name="dialogBg" xy="610,330" size="700,420" type="rect" lineSize="1" lineColor="#ff3b3c45" fillColor="#ff24252b" touchable="false" />
+    <text id="title" name="titleTxt" xy="660,375" size="600,60" font="Microsoft YaHei" fontSize="36" color="#f4f0e8" autoSize="none" text="确认操作" touchable="false" />
+    <text id="message" name="messageTxt" xy="660,465" size="600,100" font="Microsoft YaHei" fontSize="26" color="#f4f0e8" autoSize="none" text="确认信息" touchable="false" />
+    <component id="confirmButton" name="confirmBtn" src="r00000" fileName="Com/MenuBtn.xml" xy="660,640" size="270,64">
+      <Button title="确认" />
+    </component>
+    <component id="cancelButton" name="cancelBtn" src="r00000" fileName="Com/MenuBtn.xml" xy="990,640" size="270,64">
+      <Button title="返回" />
+    </component>
+  </displayList>
+</component>

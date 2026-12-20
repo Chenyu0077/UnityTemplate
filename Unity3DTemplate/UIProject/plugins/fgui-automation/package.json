@@ -1,0 +1,10 @@
+{
+  "name": "com.template.fgui-automation",
+  "displayName": "Unity3DTemplate FairyGUI 自动化",
+  "description": "监听 .agent/fgui-request.json，执行全量/选包发布、代码生成与源包刷新，并写出结果。",
+  "version": "1.0.0",
+  "author": { "name": "Unity3DTemplate" },
+  "icon": "",
+  "main": "main.js",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="load2613" hasFavorites="true">
+  <resources>
+    <folder id="/Com/" name="Com" path="/" favorite="true"/>
+    <folder id="/View/" name="View" path="/" favorite="true"/>
+    <component id="r00001" name="LoadingLayout.xml" path="/Com/" exported="true"/>
+    <component id="r00002" name="LoadingView.xml" path="/View/" exported="true"/>
+  </resources>
+  <publish name="Loading" genCode="true"/>
+</packageDescription>

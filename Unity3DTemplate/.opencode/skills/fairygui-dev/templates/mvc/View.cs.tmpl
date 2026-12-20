@@ -1,0 +1,46 @@
+using System;
+using FairyGUI;
+@@GENERATED_USING@@using ZEngine.Manager.UI;
+
+namespace GameScripts.UI
+{
+@@VIEW_SUMMARY@@
+    public sealed class @@NAME@@View : @@PARENT@@
+    {
+@@TYPED_PROPERTY@@@@PROPERTIES@@
+
+@@VIEW_INIT_SUMMARY@@
+        public override void Initialize()
+        {
+            base.Initialize();
+            _pkgName = "@@PACKAGE@@";
+            _resName = "@@COMPONENT@@";
+            ModelType = typeof(@@NAME@@Model);
+            ControllerType = typeof(@@NAME@@Controller);
+@@LAYER_CODE@@            CanRemoved = false;
+        }
+
+@@VIEW_ONCOMPLETE_SUMMARY@@
+        public override void OnComplete()
+        {
+            base.OnComplete();
+@@TYPED_GUARD@@@@ASSIGNMENTS@@
+        }
+
+@@VIEW_REFRESH_SUMMARY@@
+        public void Refresh(@@NAME@@Model model)
+        {
+            if (model == null) throw new ArgumentNullException(nameof(model));
+            // 在此渲染业务数据；不要在刷新时重复绑定按钮事件。
+        }
+@@FIND_CODE@@
+@@VIEW_RELEASE_SUMMARY@@
+        public override void OnRelease()
+        {
+            OnChanged = null;
+            Data = null;
+@@CLEAR@@
+            base.OnRelease();
+        }
+    }
+}

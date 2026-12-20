@@ -1,0 +1,6 @@
+interface:
+  display_name: "FairyGUI 面板制作"
+  short_description: "按项目规范绘制 FairyGUI 源面板，全自动发布/刷新并生成 typed MVC 脚本"
+  default_prompt: "使用 $fairygui-dev，按照本项目 FairyGUI 制作规范完成源工程面板、全自动发布/刷新与 typed MVC 接入。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="560,72" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver,4,disabled,5,selectedDisabled" />
+  <displayList>
+    <graph id="bg0" name="normalBg" xy="0,0" size="560,72" type="rect" lineSize="1" lineColor="#ff3b3c45" fillColor="#ff2d2e36" touchable="false">
+      <gearDisplay controller="button" pages="0" />
+      <relation target="" sidePair="width-width,height-height" />
+    </graph>
+    <graph id="bg1" name="hoverBg" xy="0,0" size="560,72" type="rect" lineSize="1" lineColor="#ff6d665d" fillColor="#ff3b3c45" touchable="false">
+      <gearDisplay controller="button" pages="1,2" />
+      <relation target="" sidePair="width-width,height-height" />
+    </graph>
+    <graph id="bg2" name="selectedBg" xy="0,0" size="560,72" type="rect" lineSize="1" lineColor="#ffc18d52" fillColor="#ff59412a" touchable="false">
+      <gearDisplay controller="button" pages="3" />
+      <relation target="" sidePair="width-width,height-height" />
+    </graph>
+    <graph id="bg3" name="disabledBg" xy="0,0" size="560,72" type="rect" lineSize="1" lineColor="#ff303139" fillColor="#ff23242a" touchable="false">
+      <gearDisplay controller="button" pages="4,5" />
+      <relation target="" sidePair="width-width,height-height" />
+    </graph>
+    <text id="title" name="title" xy="20,8" size="500,30" font="Microsoft YaHei" fontSize="24" color="#f4f0e8" autoSize="none" text="条目名称" touchable="false">
+      <relation target="" sidePair="width-width" />
+      <gearColor controller="button" pages="0,1,2,3,4,5" values="#f4f0e8|#ffe2ba|#ffffff|#ffe2ba|#85858e|#a18b70" default="#f4f0e8" />
+    </text>
+    <text id="subtitle" name="subtitleTxt" xy="20,40" size="500,24" font="Microsoft YaHei" fontSize="18" color="#b5b2ad" autoSize="none" text="条目说明" touchable="false">
+      <relation target="" sidePair="width-width" />
+    </text>
+  </displayList>
+  <Button mode="Radio" />
+</component>

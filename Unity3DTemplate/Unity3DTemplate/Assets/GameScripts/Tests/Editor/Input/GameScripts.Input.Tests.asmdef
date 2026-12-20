@@ -1,0 +1,10 @@
+{
+  "name": "GameScripts.Input.Tests",
+  "rootNamespace": "GameScripts.Tests.Input",
+  "references": ["GameLogic", "Zengine", "Unity.InputSystem", "Unity.InputSystem.TestFramework"],
+  "includePlatforms": ["Editor"],
+  "overrideReferences": true,
+  "precompiledReferences": ["nunit.framework.dll", "MessagePack.dll", "MessagePack.Annotations.dll"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

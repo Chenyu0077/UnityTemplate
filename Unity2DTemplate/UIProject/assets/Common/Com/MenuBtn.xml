@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="400,64" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver,4,disabled,5,selectedDisabled" />
+  <displayList>
+    <graph id="bg0" name="normalBg" xy="0,0" size="400,64" type="rect" lineSize="1" lineColor="#ff3b3c45" fillColor="#ff2d2e36" touchable="false">
+      <gearDisplay controller="button" pages="0" />
+      <relation target="" sidePair="width-width,height-height" />
+    </graph>
+    <graph id="bg1" name="selectedBg" xy="0,0" size="400,64" type="rect" lineSize="1" lineColor="#ffc18d52" fillColor="#ff59412a" touchable="false">
+      <gearDisplay controller="button" pages="1,3" />
+      <relation target="" sidePair="width-width,height-height" />
+    </graph>
+    <graph id="bg2" name="hoverBg" xy="0,0" size="400,64" type="rect" lineSize="1" lineColor="#ff6d665d" fillColor="#ff3b3c45" touchable="false">
+      <gearDisplay controller="button" pages="2" />
+      <relation target="" sidePair="width-width,height-height" />
+    </graph>
+    <graph id="bg3" name="disabledBg" xy="0,0" size="400,64" type="rect" lineSize="1" lineColor="#ff303139" fillColor="#ff23242a" touchable="false">
+      <gearDisplay controller="button" pages="4,5" />
+      <relation target="" sidePair="width-width,height-height" />
+    </graph>
+    <text id="title" name="title" xy="20,10" size="360,44" font="Microsoft YaHei" fontSize="26" color="#f4f0e8" autoSize="none" text="按钮" touchable="false" vAlign="middle">
+      <relation target="" sidePair="width-width,height-height" />
+      <gearColor controller="button" pages="0,1,2,3,4,5" values="#f4f0e8|#ffe2ba|#ffffff|#ffe2ba|#85858e|#a18b70" default="#f4f0e8" />
+    </text>
+  </displayList>
+  <Button mode="Common" />
+</component>

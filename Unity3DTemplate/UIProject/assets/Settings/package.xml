@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="sett2611" hasFavorites="true">
+  <resources>
+    <folder id="/Com/" name="Com" path="/" favorite="true"/>
+    <folder id="/View/" name="View" path="/" favorite="true"/>
+    <component id="r00013" name="SettingsForm.xml" path="/Com/" exported="true"/>
+    <component id="r00014" name="SettingsLayout.xml" path="/Com/" exported="true"/>
+    <component id="r00015" name="SettingsView.xml" path="/View/" exported="true"/>
+  </resources>
+  <publish name="Settings" genCode="true"/>
+</packageDescription>

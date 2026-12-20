@@ -1,0 +1,22 @@
+{
+    "name": "Zengine",
+    "rootNamespace": "",
+    "references": [
+        "GUID:e34a5702dd353724aa315fb8011f08c3",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:f4b3c9b258b9720429457195d5c71510",
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:18d7df514cc26af4b86dbcb5d205ae94",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:fb55c06547d68094aadb7fa783759d17"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="f70pfjtk" hasFavorites="true">
+  <resources>
+    <folder id="/Com/" name="Com" path="/" favorite="true"/>
+    <folder id="/View/" name="View" path="/" favorite="true"/>
+    <component id="r00000" name="MenuBtn.xml" path="/Com/" exported="true"/>
+    <component id="r00001" name="DropdownListItem.xml" path="/Com/" exported="true"/>
+    <component id="r00003" name="VolSlider.xml" path="/Com/" exported="true"/>
+    <component id="r00004" name="DropdownListPopup.xml" path="/Com/" exported="true"/>
+    <component id="r00005" name="DropdownSelector.xml" path="/Com/" exported="true"/>
+    <component id="r00007" name="ConfirmDialog.xml" path="/Com/" exported="true"/>
+    <component id="qslot001" name="ItemSlotBtn.xml" path="/Com/" exported="true"/>
+    <component id="r00008" name="FilterToggle.xml" path="/Com/" exported="true"/>
+    <component id="r00009" name="ScrollBarV.xml" path="/Com/" exported="true"/>
+  </resources>
+  <publish name="Common" genCode="true"/>
+</packageDescription>

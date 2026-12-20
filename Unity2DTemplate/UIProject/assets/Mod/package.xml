@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="modv2611" hasFavorites="true">
+  <resources>
+    <folder id="/Com/" name="Com" path="/" favorite="true"/>
+    <folder id="/View/" name="View" path="/" favorite="true"/>
+    <component id="r00002" name="ModListItem.xml" path="/Com/" exported="true"/>
+    <component id="r00009" name="ModDescriptionPanel.xml" path="/Com/" exported="true"/>
+    <component id="r00010" name="ModBrowserContent.xml" path="/Com/" exported="true"/>
+    <component id="r00011" name="ModLayout.xml" path="/Com/" exported="true"/>
+    <component id="r00012" name="ModView.xml" path="/View/" exported="true"/>
+  </resources>
+  <publish name="Mod" genCode="true"/>
+</packageDescription>

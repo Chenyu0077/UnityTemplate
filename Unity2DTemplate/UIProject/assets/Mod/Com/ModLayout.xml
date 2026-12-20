@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="1920,1080">
+  <displayList>
+    <graph id="panel" name="panelBg" xy="220,100" size="1480,880" type="rect" lineSize="1" lineColor="#ff3b3c45" fillColor="#ff202127" touchable="false" />
+    <text id="heading" name="headingTxt" xy="290,145" size="1000,65" font="Microsoft YaHei" fontSize="44" color="#f4f0e8" autoSize="none" text="MOD  /  本地模组" touchable="false" />
+    <graph id="rule" name="headerDivider" xy="290,235" size="1340,2" type="rect" lineSize="0" lineColor="#ff3b3c45" fillColor="#ff50483f" touchable="false" />
+    <component id="content" name="content" src="r00010" fileName="Com/ModBrowserContent.xml" xy="0,0" />
+    <component id="closeButton" name="closeBtn" src="r00000" fileName="Com/MenuBtn.xml" xy="1390,860" size="240,64" pkg="f70pfjtk">
+      <Button title="返回" />
+    </component>
+  </displayList>
+</component>

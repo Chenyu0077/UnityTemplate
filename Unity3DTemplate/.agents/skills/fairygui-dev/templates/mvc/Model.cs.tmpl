@@ -1,0 +1,27 @@
+using System;
+using ZEngine.Manager.UI;
+
+namespace GameScripts.UI
+{
+@@MODEL_SUMMARY@@
+    public sealed class @@NAME@@Model : BaseModel
+    {
+        /// <summary>界面数据变化；Controller 订阅后驱动 View.Refresh。</summary>
+        public event Action Changed;
+
+@@MODEL_INIT_SUMMARY@@
+        public override void Initialize() { }
+
+@@MODEL_RELEASE_SUMMARY@@
+        public override void OnRelease()
+        {
+            Changed = null;
+        }
+
+        /// <summary>字段修改后调用，通知 Controller 刷新界面。</summary>
+        protected void Notify()
+        {
+            Changed?.Invoke();
+        }
+    }
+}

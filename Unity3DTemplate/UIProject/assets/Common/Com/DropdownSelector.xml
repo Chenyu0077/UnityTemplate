@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="500,64" extention="ComboBox">
+  <displayList>
+    <graph id="background" name="selectorBg" xy="0,0" size="500,64" type="rect" lineSize="1" lineColor="#ff3b3c45" fillColor="#ff24252b" touchable="true" />
+    <text id="title" name="title" xy="20,12" size="420,40" font="Microsoft YaHei" fontSize="26" color="#f4f0e8" autoSize="none" text="选择" touchable="false" />
+    <text id="arrow" name="dropdownArrowTxt" xy="455,12" size="40,40" font="Microsoft YaHei" fontSize="26" color="#f4f0e8" autoSize="none" text="▾" touchable="false" />
+  </displayList>
+  <ComboBox dropdown="ui://f70pfjtkr00004" />
+</component>

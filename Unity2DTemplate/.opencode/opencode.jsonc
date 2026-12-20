@@ -1,0 +1,16 @@
+﻿{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "luban": {
+        "type": "local",
+        "command": ["dotnet", "Unity2DTemplate/Tools/Luban.Mcp/Luban.Mcp.dll"],
+        "cwd": ".",
+        "environment": {
+          "LUBAN_DLL": "Unity2DTemplate/Tools/Luban/Luban.dll",
+          "LUBAN_AGENT_DLL": "Unity2DTemplate/Tools/Luban.Agent/Luban.Agent.dll"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<packageDescription id="tmpl2611">
+  <resources>
+    <folder id="/Com/" name="Com" path="/" favorite="true" />
+    <folder id="/View/" name="View" path="/" favorite="true" />
+    <component id="r00001" name="TemplateButton.xml" path="/Com/" exported="true" />
+    <component id="r00002" name="TemplateListItem.xml" path="/Com/" exported="true" />
+    <component id="r00003" name="TemplatePanel.xml" path="/Com/" exported="true" />
+    <component id="r00004" name="TemplateView.xml" path="/View/" exported="true" />
+  </resources>
+  <publish name="Template" genCode="true"/>
+</packageDescription>

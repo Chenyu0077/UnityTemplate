@@ -1,0 +1,15 @@
+﻿{
+  "solution": "Unity3DTemplate.sln",
+  "bootstrapScene": "Assets/GameAssets/Scenes/Boot.unity",
+  "tests": {
+    "editor": {
+      "filter": "GameLogic.Core.Tests",
+      "filterType": "assembly"
+    },
+    "playmode": {
+      "filter": "GameScripts.Framework.PlayMode.Tests",
+      "filterType": "assembly"
+    }
+  },
+  "project": "Unity3DTemplate"
+}

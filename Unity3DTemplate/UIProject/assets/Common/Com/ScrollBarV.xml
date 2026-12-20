@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="12,120" extention="ScrollBar">
+  <displayList>
+    <graph id="bar" name="bar" xy="0,0" size="12,120" type="rect" lineSize="0" lineColor="#00000000" fillColor="#26ffffff" corner="3" touchable="false">
+      <relation target="" sidePair="height-height" />
+    </graph>
+    <graph id="grip" name="grip" xy="0,0" size="12,60" type="rect" lineSize="0" lineColor="#00000000" fillColor="#cce1aa67" corner="3" touchable="true">
+      <relation target="" sidePair="width-width" />
+    </graph>
+  </displayList>
+  <ScrollBar fixedGripSize="false" />
+</component>

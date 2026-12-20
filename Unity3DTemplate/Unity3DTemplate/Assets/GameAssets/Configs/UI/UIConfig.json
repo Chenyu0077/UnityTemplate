@@ -1,0 +1,14 @@
+{
+  "Common": [],
+  "Loading": [],
+  "MainMenu": [
+    "Common"
+  ],
+  "Mod": [
+    "Common"
+  ],
+  "Settings": [
+    "Common"
+  ],
+  "Template": []
+}

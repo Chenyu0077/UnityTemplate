@@ -1,0 +1,6 @@
+﻿interface:
+  display_name: "Shader 开发"
+  short_description: "URP 14 / HLSL / Shader Graph 与 2D 特效实现排查"
+  default_prompt: "使用 $shader-dev，按 Unity2DTemplate 的 URP 14 约定实现或排查 Shader 效果。"
+policy:
+  allow_implicit_invocation: true

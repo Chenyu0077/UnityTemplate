@@ -1,0 +1,81 @@
+# Unity 工程内部忽略规则（相对本目录，派生重命名项目时无需改动）
+
+# Unity 自动生成与运行缓存
+.utmp/
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.log
+!**/Manager.Log/
+sysinfo.txt
+mono_crash.*
+crashlytics-build.properties
+
+# 本工程框架与本地运行期产物（Assets/Plugins/BqLog 源码与插件正常入库，此处仅忽略运行期生成的日志目录）
+/[Bb]q[Ll]og/
+/bqlog_mmap/
+/Bundles/
+/[Oo]utput/
+/tmp/
+/ResourceDownloads/
+/steam_appid.txt
+/[Aa]ssets/StreamingAssets/yoo/
+/[Aa]ssets/StreamingAssets/yoo.meta
+
+# 自动生成的解决方案、工程与调试符号
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+/[Aa]ssets/Plugins/Editor/JetBrains*
+*.DotSettings.user
+
+# 构建产物与导出包
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+
+# 测试、Addressables、Visual Scripting、UI Toolkit 与场景缓存
+InitTestScene*.unity*
+/[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+/ServerData
+/[Aa]ssets/StreamingAssets/aa*
+/[Aa]ssets/AddressableAssetsData/link.xml*
+/[Aa]ssets/Addressables_Temp*
+/[Aa]ssets/AddressableAssetsData/*/*.bin*
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers.meta
+/UIElementsSchema/
+/[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Blender 自动备份
+*.blend1
+*.blend1.meta

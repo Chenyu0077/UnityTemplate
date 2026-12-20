@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1200,720">
+  <controller name="mode" pages="0,list,1,empty" selected="0"/>
+  <displayList>
+    <graph id="panelBg" name="panelBg" xy="0,0" size="1200,720" touchable="false" type="rect" lineColor="#ff3b3c45" fillColor="#ff202127"/>
+    <text id="title" name="titleTxt" xy="40,32" size="800,56" font="Microsoft YaHei" fontSize="36" color="#f4f0e8" autoSize="none" text="模板面板"/>
+    <text id="subtitle" name="subtitleTxt" xy="40,92" size="900,36" font="Microsoft YaHei" fontSize="20" color="#b5b2ad" autoSize="none" text="FGUI 生成代码 + ZEngine MVC 接入示例"/>
+    <graph id="divider" name="headerDivider" xy="40,146" size="1120,2" touchable="false" type="rect" lineSize="0" lineColor="#ff3b3c45" fillColor="#ff50483f"/>
+    <list id="itemList" name="itemList" xy="40,180" size="1120,360" layout="single_column" overflow="scroll" scrollBarFlags="2" lineGap="8" colGap="8" defaultItem="ui://tmpl2611r00002">
+      <gearDisplay controller="mode" pages="0"/>
+    </list>
+    <text id="empty" name="emptyTxt" xy="40,340" size="1120,80" font="Microsoft YaHei" fontSize="24" color="#b5b2ad" align="center" vAlign="middle" autoSize="none" text="暂无可展示的条目">
+      <gearDisplay controller="mode" pages="1"/>
+    </text>
+    <text id="count" name="countTxt" xy="40,560" size="400,32" font="Microsoft YaHei" fontSize="20" color="#b5b2ad" autoSize="none" text="共 0 项"/>
+    <component id="closeButton" name="closeBtn" src="r00001" fileName="Com/TemplateButton.xml" xy="1010,32" size="150,56">
+      <Button title="关闭"/>
+    </component>
+    <component id="cancelButton" name="cancelBtn" src="r00001" fileName="Com/TemplateButton.xml" xy="640,620" size="240,56">
+      <Button title="取消"/>
+    </component>
+    <component id="confirmButton" name="confirmBtn" src="r00001" fileName="Com/TemplateButton.xml" xy="900,620" size="240,56">
+      <Button title="确定"/>
+    </component>
+  </displayList>
+</component>

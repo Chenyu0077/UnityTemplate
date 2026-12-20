@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="500,280">
+  <displayList>
+    <graph id="background" name="popupBg" xy="0,0" size="500,280" type="rect" lineSize="1" lineColor="#ff3b3c45" fillColor="#ff24252b" touchable="true">
+      <relation target="" sidePair="width-width,height-height" />
+    </graph>
+    <list id="list" name="list" xy="8,8" size="484,264" overflow="scroll" scrollBarFlags="2" layout="single_column" lineGap="8" colGap="8" defaultItem="ui://f70pfjtkr00001" />
+  </displayList>
+</component>

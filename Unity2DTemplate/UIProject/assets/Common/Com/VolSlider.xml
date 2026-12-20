@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="500,40" extention="Slider">
+  <displayList>
+    <graph id="track" name="trackBg" xy="0,15" size="500,10" type="rect" lineSize="0" lineColor="#ff3b3c45" fillColor="#ff3b3c45" touchable="false" />
+    <graph id="bar" name="bar" xy="0,15" size="500,10" type="rect" lineSize="0" lineColor="#ff3b3c45" fillColor="#ffe1aa67" touchable="false" />
+    <component id="grip" name="grip" src="r00000" fileName="Com/MenuBtn.xml" xy="480,0" size="20,40">
+      <Button title="" />
+    </component>
+  </displayList>
+  <Slider value="100" max="100" />
+</component>

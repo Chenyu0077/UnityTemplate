@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="1920,1080">
+  <displayList>
+    <component id="layout" name="layout" src="r00006" fileName="Com/MainMenuLayout.xml" xy="0,0" />
+    <component id="confirmation" name="confirmDialog" src="r00007" fileName="Com/ConfirmDialog.xml" xy="0,0" visible="false" pkg="f70pfjtk" />
+  </displayList>
+</component>
